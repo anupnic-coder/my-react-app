@@ -4,6 +4,7 @@ export default function App(){
   return(
     <div>
     <Welcome/>
+    <br/>
     <Person name="Anup" age={30}/>
     </div>
   )
